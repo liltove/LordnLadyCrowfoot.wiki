@@ -7,7 +7,7 @@ NPCS, Player, Enemies, and so forth...
 
 ## Items
 Things that can be picked up or manipulated in the world
-* 
+* barrel
 
 ## Background & Landscape
 Tiles for the floors, walls, etc.
