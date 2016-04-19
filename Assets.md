@@ -1,4 +1,5 @@
-# Assets that need to be created:
+<!-- TO STRIKETHROUGH A COMPLETED ITEM USE <del> in front of the item -->
+# Assets:
 
 ## Characters
 NPCS, Player, Enemies, and so forth...
